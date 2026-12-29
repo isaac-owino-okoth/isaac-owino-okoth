@@ -1,126 +1,196 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Academic website of Dr. Isaac Owino Okoth, Dean of the School of Mathematics, Statistics and Actuarial Science at Maseno University.">
-  <title>Dr. Isaac Owino Okoth | Mathematics & Leadership</title>
-  <style>
-    :root { --navy:#102a43; --blue:#176b87; --gold:#d6a84f; --ink:#243b53; --muted:#627d98; --paper:#f5f8fb; --white:#fff; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; font-family: system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:var(--ink); background:var(--paper); line-height:1.65; }
-    a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
-    .topbar { background:var(--navy); color:white; padding:14px 5%; display:flex; justify-content:space-between; align-items:center; gap:20px; }
-    .brand { font-weight:750; letter-spacing:.02em; }
-    nav { display:flex; flex-wrap:wrap; gap:16px; justify-content:flex-end; }
-    nav a { color:#eaf2f8; font-size:.92rem; }
-    .hero { background:linear-gradient(125deg,#102a43 0%,#176b87 100%); color:white; padding:76px 5% 70px; }
-    .hero-inner { max-width:1120px; margin:auto; display:grid; grid-template-columns:1.5fr .8fr; gap:40px; align-items:center; }
-    .eyebrow { text-transform:uppercase; letter-spacing:.15em; color:#f2d28a; font-size:.78rem; font-weight:700; }
-    h1 { font-size:clamp(2.2rem,5vw,4rem); line-height:1.1; margin:12px 0 18px; }
-    .hero p { max-width:680px; font-size:1.1rem; color:#e6f0f6; }
-    .portrait { min-height:290px; border:1px solid #ffffff55; border-radius:22px; background:#ffffff12; display:flex; align-items:center; justify-content:center; text-align:center; padding:25px; color:#dceaf3; }
-    .portrait strong { display:block; font-size:1.1rem; }
-    .buttons { display:flex; gap:12px; flex-wrap:wrap; margin-top:26px; }
-    .btn { display:inline-block; padding:11px 18px; border-radius:8px; font-weight:650; }
-    .btn.gold { background:var(--gold); color:#172b3a; } .btn.outline { border:1px solid #dceaf3; color:white; }
-    main { max-width:1120px; margin:auto; padding:22px 5% 65px; }
-    section { padding:38px 0; scroll-margin-top:30px; }
-    h2 { color:var(--navy); font-size:clamp(1.6rem,3vw,2.2rem); margin:0 0 16px; }
-    .intro { max-width:780px; color:var(--muted); }
-    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-top:22px; }
-    .card { background:white; padding:23px; border-radius:14px; border:1px solid #e3ebf2; box-shadow:0 5px 18px #102a4308; }
-    .card h3 { margin:0 0 8px; color:var(--navy); }
-    .leadership { border-left:4px solid var(--gold); }
-    .tag { display:inline-block; background:#eaf3f7; color:#176b87; border-radius:20px; padding:4px 10px; font-size:.82rem; margin:4px 5px 0 0; }
-    ul { padding-left:20px; } li { margin:6px 0; }
-    .callout { background:#eaf2f8; padding:22px; border-radius:12px; margin-top:18px; }
-    footer { background:var(--navy); color:#dceaf3; padding:28px 5%; text-align:center; font-size:.92rem; }
-    footer a { color:#f2d28a; }
-    @media(max-width:760px) { .hero-inner { grid-template-columns:1fr; } .portrait { min-height:160px; } .grid { grid-template-columns:1fr; } .topbar { align-items:flex-start; flex-direction:column; } nav { justify-content:flex-start; gap:10px 14px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Academic profile of Dr. Isaac Owino Okoth, Senior Lecturer in Mathematics and Dean at Maseno University.">
+<title>Dr. Isaac Owino Okoth | Mathematics & Research</title>
+<style>
+:root{--navy:#10243a;--blue:#1e5277;--gold:#d7a94b;--ink:#243447;--muted:#637487;--paper:#f5f7fa;--white:#fff;--line:#e3e9ef}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(16,36,58,.96);backdrop-filter:blur(10px);color:white;border-bottom:1px solid #ffffff20}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:750;letter-spacing:.02em;color:white}.brand span{color:var(--gold)}nav{display:flex;gap:21px;align-items:center}nav a{color:#eaf0f6;font-size:.88rem}.menu{display:none;background:none;border:1px solid #ffffff55;color:white;padding:7px 11px;border-radius:7px}
+.hero{background:radial-gradient(circle at 80% 20%,#2d6282 0,transparent 34%),linear-gradient(125deg,#10243a,#173c59);color:white;padding:90px 0 82px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff18;border-radius:50%;right:-130px;bottom:-260px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}
+.eyebrow{color:#e6bd68;text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:750}.hero h1{font-family:Georgia,serif;font-size:clamp(2.7rem,6vw,4.7rem);line-height:1.08;max-width:800px;margin:15px 0}.hero h1 span{color:#e8c36f}.hero p{font-size:1.12rem;color:#d7e2ec;max-width:700px;margin:0 0 27px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:11px 18px;border-radius:7px;font-weight:700;font-size:.9rem}.primary{background:var(--gold);color:#14283b}.outline{border:1px solid #ffffff70;color:white}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-30px;position:relative;z-index:2}.stat{background:white;padding:22px;border-radius:10px;box-shadow:0 12px 30px #1a33450c;border:1px solid var(--line)}.stat strong{display:block;font-family:Georgia,serif;font-size:1.8rem;color:var(--navy)}.stat span{font-size:.84rem;color:var(--muted)}
+section{padding:72px 0}.section-head{margin-bottom:28px}.kicker{font-size:.73rem;text-transform:uppercase;letter-spacing:.16em;color:#a47a2d;font-weight:800}.section-head h2{font:700 clamp(1.9rem,4vw,2.65rem)/1.15 Georgia,serif;color:var(--navy);margin:7px 0}.section-head p{color:var(--muted);max-width:720px;margin:0}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:26px}.panel h3{font:700 1.25rem Georgia,serif;color:var(--navy);margin:0 0 12px}.panel p{margin:0 0 12px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tag{background:#edf3f7;color:#234b68;padding:6px 10px;border-radius:99px;font-size:.82rem;font-weight:650}
+.timeline{border-left:2px solid #dce5ec;margin-left:8px;padding-left:24px}.item{position:relative;margin:0 0 25px}.item:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--gold);left:-30px;top:8px;box-shadow:0 0 0 4px #f8f1e4}.item h3{margin:0;color:var(--navy);font-size:1.05rem}.date{font-size:.82rem;color:#9a722b;font-weight:750}.item p{margin:4px 0 0;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.grant{border-top:3px solid var(--gold)}.grant .amount{font:700 1.5rem Georgia,serif;color:var(--blue);margin:10px 0}.grant p{color:var(--muted);font-size:.93rem}
+.pub-tools{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px}.pub-tools input,.pub-tools select{border:1px solid var(--line);border-radius:7px;padding:11px 13px;background:white;font:inherit}.pub-tools input{flex:1;min-width:230px}.pub-list{counter-reset:pub;display:grid;gap:0}.publication{counter-increment:pub;padding:13px 14px 13px 48px;border-bottom:1px solid var(--line);position:relative;background:white}.publication:before{content:counter(pub);position:absolute;left:14px;top:13px;color:#a47a2d;font-weight:800;font-size:.85rem}.publication em{font-family:Georgia,serif}.publication .status{font-size:.73rem;text-transform:uppercase;letter-spacing:.06em;color:#738395;margin-left:5px}
+.pub-count{color:var(--muted);font-size:.86rem;margin-bottom:10px}.more{display:inline-block;margin-top:17px;background:var(--navy);color:white;padding:10px 15px;border-radius:7px;border:0;cursor:pointer;font-weight:650}
+footer{background:var(--navy);color:#d7e2ec;padding:45px 0}.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot h2{font:700 1.5rem Georgia,serif;color:white;margin:0 0 8px}.foot p{margin:4px 0;color:#c2d0dc}.foot a{color:#f0c66f}.small{font-size:.8rem;color:#9fb0bf;margin-top:25px;border-top:1px solid #ffffff20;padding-top:18px}
+@media(max-width:760px){nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy);padding:16px 4%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.stats{grid-template-columns:repeat(2,1fr)}.grid,.cards{grid-template-columns:1fr}.hero{padding:68px 0 65px}section{padding:55px 0}}
+@media print{header,.actions,.pub-tools,.more{display:none}.hero{padding:35px;background:var(--navy)!important}.stats{margin:15px 0}.stat,.panel{box-shadow:none;break-inside:avoid}section{padding:25px 0}body{background:white}}
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand">Isaac Owino Okoth</div>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a><a href="#research">Research</a><a href="#mentorship">Mentorship</a>
-      <a href="#leadership">Leadership</a><a href="#collaborations">Collaborations</a><a href="#contact">Contact</a>
-    </nav>
-  </header>
+<header><div class="wrap nav"><a class="brand" href="#home">ISAAC <span>OKOTH</span></a><button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">Menu</button><nav>
+<a href="#about">About</a><a href="#career">Career</a><a href="#research">Research</a><a href="#conferences">Conferences</a><a href="#publications">Publications</a><a href="#contact">Contact</a>
+</nav></div></header>
+<main id="home">
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Academic • Researcher • University Leader</div>
+<h1>Dr. Isaac Owino <span>Okoth</span></h1>
+<p>Senior Lecturer in Mathematics and Dean of the School of Mathematics, Statistics and Actuarial Science at Maseno University, Kenya.</p>
+<div class="actions"><a class="btn primary" href="#publications">Explore publications</a><a class="btn outline" href="#contact">Get in touch</a></div>
+</div></section>
+<div class="wrap stats">
+<div class="stat"><strong>2015</strong><span>PhD in Mathematics</span></div>
+<div class="stat"><strong>2022–</strong><span>Dean, School of Mathematics</span></div>
+<div class="stat"><strong>53</strong><span>Works listed in CV</span></div>
+<div class="stat"><strong>4</strong><span>Core research areas</span></div>
+</div>
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">Profile</div><h2>About Dr. Okoth</h2><p>Academic leadership grounded in mathematical research, teaching and postgraduate mentorship.</p></div>
+<div class="grid"><div class="panel"><h3>Academic profile</h3><p>Dr. Isaac Owino Okoth is a mathematician at Maseno University. His academic career at the university spans roles as Graduate Assistant, Tutorial Fellow, Lecturer and Senior Lecturer. He has served in academic leadership roles including Department Chair and Dean.</p><p>His research interests are in the broad areas of <strong>Combinatorics, Graph Theory, Number Theory and Mathematics Education</strong>. His CV records research grants, postgraduate thesis supervision and publications in combinatorics and related fields.</p><div class="tags"><span class="tag">Combinatorics</span><span class="tag">Graph Theory</span><span class="tag">Number Theory</span><span class="tag">Mathematics Education</span></div></div>
+<div class="panel"><h3>Current appointment</h3><div class="date">JULY 2025 – PRESENT</div><h3>Senior Lecturer in Mathematics</h3><p>Maseno University, Kenya</p><div class="date" style="margin-top:20px">AUGUST 2022 – PRESENT</div><h3>Dean</h3><p>School of Mathematics, Statistics and Actuarial Science, Maseno University.</p></div></div></div></section>
+<section id="career" style="background:#edf2f6"><div class="wrap"><div class="section-head"><div class="kicker">Experience & education</div><h2>Academic journey</h2></div><div class="grid"><div class="panel"><h3>Teaching experience</h3><div class="timeline">
+<div class="item"><div class="date">JULY 2025 – PRESENT</div><h3>Senior Lecturer in Mathematics</h3><p>Maseno University</p></div>
+<div class="item"><div class="date">APRIL 2015 – JUNE 2025</div><h3>Lecturer in Mathematics</h3><p>Maseno University</p></div>
+<div class="item"><div class="date">DECEMBER 2010 – MARCH 2015</div><h3>Tutorial Fellow</h3><p>Maseno University</p></div>
+<div class="item"><div class="date">APRIL 2008 – DECEMBER 2010</div><h3>Graduate Assistant</h3><p>Maseno University</p></div></div></div>
+<div class="panel"><h3>Education</h3><div class="timeline">
+<div class="item"><div class="date">2012–2015</div><h3>PhD in Mathematics</h3><p>University of Stellenbosch, South Africa. Thesis: <em>Combinatorics of oriented trees and tree-like structures.</em></p></div>
+<div class="item"><div class="date">2010–2011</div><h3>PGD in Mathematical Sciences</h3><p>University of the Western Cape, South Africa, in association with AIMS-SA.</p></div>
+<div class="item"><div class="date">2008–2010</div><h3>MSc in Pure Mathematics</h3><p>Maseno University, Kenya. Thesis: <em>Block quivers and their mutations.</em></p></div>
+<div class="item"><div class="date">2003–2007</div><h3>BEd (Science), First Class Honours</h3><p>Maseno University, Kenya.</p></div></div></div></div>
+<div class="panel" style="margin-top:20px"><h3>Academic leadership & service</h3><div class="cards">
+<div><div class="date">AUGUST 2022 – PRESENT</div><strong>Dean</strong><p>School of Mathematics, Statistics and Actuarial Science, Maseno University.</p></div>
+<div><div class="date">MAY 2019 – AUGUST 2022</div><strong>Chairman</strong><p>Department of Pure and Applied Mathematics, Maseno University.</p></div>
+<div><div class="date">SEPTEMBER 2016 – MAY 2019</div><strong>Chairman</strong><p>School Postgraduate Studies Committee, Maseno University.</p></div>
+<div><div class="date">FEBRUARY 2019 – MAY 2025</div><strong>Vice Chairman, Board of Management</strong><p>St. Anne’s Secondary School – Ojwando, Oyugis, Kenya.</p></div>
+</div></div></div></section>
+<section id="research"><div class="wrap"><div class="section-head"><div class="kicker">Research & mentorship</div><h2>Research activity</h2><p>Research grants and postgraduate supervision documented in the December 2026 CV.</p></div>
+<div class="cards">
+<div class="panel grant"><div class="date">2026–2028 • CO-PRINCIPAL INVESTIGATOR</div><h3>Scientific Evaluation of SafeMamaTech (SMT)</h3><p>A Mixed-Methods Impact and Cost-Effectiveness Study in Kisumu, Kenya.</p><p>Funder: Stichting PharmAccess, Netherlands.</p></div>
+<div class="panel grant"><div class="date">2026–2028 • CO-PRINCIPAL INVESTIGATOR</div><h3>Enumeration of tree families and flattened combinatorial structures</h3><p>Funder: Africa UniNeT, Austria.</p><p><a href="https://africa-uninet.at/en/projects/call6/p257-kenya-uganda" target="_blank" rel="noopener">Project information ↗</a></p></div>
+</div>
+<div class="panel" style="margin-top:20px"><h3>Postgraduate students supervised</h3>
+<p>All 19 students and supervision entries listed in the supplied CV are included below.</p>
+<div class="student-list" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px">
+<div><strong>1. Fidel Oduol</strong><p>PhD in Pure Mathematics, Moi University — Graduated 2026.</p><p><em>Counting formulas for classes of plane trees.</em></p></div>
+<div><strong>2. Albert Nyariaro</strong><p>PhD in Pure Mathematics, Moi University — Graduated 2026.</p><p><em>Combinatorial formulas for counting k-plane trees, marked noncrossing trees and their generalizations.</em></p></div>
+<div><strong>3. Yvonne Wakuthii Kariuki</strong><p>PhD in Pure Mathematics, Moi University — Graduated 2025.</p><p><em>Enumeration of skew 2–Dyck paths, non-decreasing 2–plane trees, non-decreasing 2–noncrossing trees and related combinatorial structures.</em></p></div>
+<div><strong>4. Vitalice Wamnyolo</strong><p>MSc in Pure Mathematics, Maseno University — Graduated 2025.</p><p><em>Properties of Pseudo-Orthogonal Chebyshev-Like Polynomials.</em></p></div>
+<div><strong>5. Christopher Amolo Onyango</strong><p>MSc in Pure Mathematics, Maseno University — Graduated 2024.</p><p><em>Enumeration of plane and d-ary tree-like structures.</em></p></div>
+<div><strong>6. Sylvester Arthur Abayo</strong><p>MSc in Pure Mathematics, Maseno University — Graduated 2024.</p><p><em>Reachability in labelled complete m-ary trees.</em></p></div>
+<div><strong>7. Albert Oloo Nyariaro</strong><p>MSc in Pure Mathematics, Maseno University — Graduated 2021.</p><p><em>Enumeration of trees by degree sequences and reachability of vertices.</em></p></div>
+<div><strong>8. Donnie Munyao Kasyoki</strong><p>PhD in Pure Mathematics, Maseno University — Graduated 2021.</p><p><em>Regular prime graphs of selected classes of nonabelian finite groups.</em></p></div>
+<div><strong>9. Fidel Ochieng Oduol</strong><p>MSc in Pure Mathematics, Maseno University — Graduated 2021.</p><p><em>On shifted Fibonacci numbers and their polynomials.</em></p></div>
+<div><strong>10. Meshack Ochieng Agwang</strong><p>MSc in Pure Mathematics, Maseno University — Graduated 2019.</p><p><em>Groups of composition operators on Dirichlet spaces of the upper half plane.</em></p></div>
+<div><strong>11. Omondi Eric Gori</strong><p>MSc in Pure Mathematics, Maseno University — Graduated 2019.</p><p><em>Duality properties of non-reflexive Bergman space of the upper half-plane.</em></p></div>
+<div><strong>12. Mose Samuel Bagasa</strong><p>MSc in Pure Mathematics, Maseno University — Graduated 2019.</p><p><em>Spectral properties of semigroups of weighted composition operators on the Bloch space.</em></p></div>
+<div><strong>13. Sylvester Arthur Abayo</strong><p>PhD in Pure Mathematics, Maseno University — Thesis writing.</p></div>
+<div><strong>14. Felgona Tana</strong><p>PhD in Applied Statistics, Maseno University — Thesis writing.</p></div>
+<div><strong>15. Peter Macharia</strong><p>Multimedia University of Kenya — Thesis writing.</p></div>
+<div><strong>16. Vitalice Wamnyolo</strong><p>PhD in Pure Mathematics, Maseno University — Problem solving.</p></div>
+<div><strong>17. Paul Emong</strong><p>PhD in Pure Mathematics, Maseno University — Problem solving.</p></div>
+<div><strong>18. Andrew Odwali</strong><p>MSc in Pure Mathematics, Maseno University — Problem solving.</p></div>
+<div><strong>19. Kenneth Lumumba</strong><p>MSc in Pure Mathematics, Maseno University — Problem solving.</p></div>
+</div></div>
+</div></section>
 
-  <div class="hero">
-    <div class="hero-inner">
-      <div>
-        <div class="eyebrow">Mathematics · Research · Academic Leadership</div>
-        <h1>Dr. Isaac Owino Okoth</h1>
-        <p>Dean, School of Mathematics, Statistics and Actuarial Science<br>Maseno University, Kenya</p>
-        <p>Academic, researcher and mentor working in pure mathematics, with research interests in combinatorics and enumerative structures.</p>
-        <div class="buttons">
-          <a class="btn gold" href="#research">Explore Research</a>
-          <a class="btn outline" href="#leadership">Leadership Profile</a>
-        </div>
-      </div>
-      <div class="portrait"><div><strong>Profile photograph</strong>Replace this panel with your preferred professional portrait.</div></div>
-    </div>
-  </div>
+<section id="conferences" style="background:#edf2f6"><div class="wrap">
+<div class="section-head"><div class="kicker">Academic engagement</div><h2>Conferences & workshops</h2>
+<p>Conference presentations, seminars and professional development activities recorded in the CV.</p></div>
+<div class="panel"><div class="timeline">
+<div class="item"><div class="date">4 DECEMBER 2026</div><h3>3rd Workshop on Enumerative and Analytic Combinatorics</h3><p>Presented a paper, Graz University of Technology, Austria.</p></div>
+<div class="item"><div class="date">FEBRUARY 2026</div><h3>African Enumerative Combinatorics Community</h3><p>Presented a paper virtually.</p></div>
+<div class="item"><div class="date">DECEMBER 2025</div><h3>School of Mathematics Seminar</h3><p>Presented a paper, Maseno University, Kenya.</p></div>
+<div class="item"><div class="date">JULY 2022</div><h3>African Mathematics Seminar</h3><p>Presented a paper virtually, University of Nairobi, Kenya.</p></div>
+<div class="item"><div class="date">JUNE 2022</div><h3>Combinatorial Research Studio Seminars</h3><p>Presented a paper virtually.</p></div>
+<div class="item"><div class="date">MARCH 2022</div><h3>DIES-DAAD Training of Heads of Departments on Management in Post-COVID 19 Era</h3><p>Attended training, Moi University, Eldoret, Kenya.</p></div>
+<div class="item"><div class="date">JULY 2021</div><h3>Strathmore International Mathematics Conference</h3><p>Presented a paper, Strathmore University, Nairobi, Kenya.</p></div>
+<div class="item"><div class="date">AUGUST 2019</div><h3>Strathmore International Mathematics Conference</h3><p>Presented a paper, Strathmore University, Nairobi, Kenya.</p></div>
+<div class="item"><div class="date">13–17 AUGUST 2018</div><h3>MARMS Workshop: “Around Algebra, Combinatorics and Number Theory”</h3><p>Presented two papers, University of Malawi, Chancellor College, Zomba, Malawi.</p></div>
+<div class="item"><div class="date">AUGUST 2015</div><h3>Strathmore International Mathematics Conference</h3><p>Presented a paper, Strathmore University, Nairobi, Kenya.</p></div>
+<div class="item"><div class="date">JULY 2015</div><h3>Experimental Pure Mathematics Workshop</h3><p>Conducted a workshop at Makerere University, Kampala, Uganda.</p></div>
+<div class="item"><div class="date">OCTOBER 2013</div><h3>Annual Congress of South African Mathematical Society</h3><p>Presented a paper, Pietermaritzburg, University of KwaZulu Natal, South Africa.</p></div>
+<div class="item"><div class="date">OCTOBER 2012</div><h3>Annual Congress of South African Mathematical Society</h3><p>Presented a paper, Matieland, University of Stellenbosch, South Africa.</p></div>
+<div class="item"><div class="date">AUGUST 2011</div><h3>Strathmore International Mathematics Conference</h3><p>Presented a paper, Strathmore University, Nairobi, Kenya.</p></div>
+</div></div></div></section>
 
-  <main>
-    <section id="about">
-      <h2>About</h2>
-      <p class="intro">Dr. Isaac Owino Okoth is a mathematician at Maseno University, Kenya, serving as Dean of the School of Mathematics, Statistics and Actuarial Science. His academic work combines mathematical research, postgraduate supervision, collaboration and school leadership.</p>
-      <div class="callout"><strong>Academic appointment:</strong> Senior Lecturer in Pure Mathematics (effective 1 July 2025) · Dean, School of Mathematics, Statistics and Actuarial Science.</div>
-    </section>
-
-    <section id="research">
-      <h2>Research & Publications</h2>
-      <p class="intro">Research interests include enumerative combinatorics and the study of tree families and related combinatorial structures.</p>
-      <div class="grid">
-        <article class="card"><h3>Research themes</h3><span class="tag">Enumerative Combinatorics</span><span class="tag">Tree Enumeration</span><span class="tag">Combinatorial Structures</span><span class="tag">Generating Functions</span><p>Research on counting, structural properties and bijective relationships among combinatorial families.</p></article>
-        <article class="card"><h3>Selected publications</h3><p>Add publication titles, journal names, years, DOI links and downloadable manuscripts here. This section is prepared for a verified publication list.</p><p><a href="#contact">Request or share publication details →</a></p></article>
-      </div>
-    </section>
-
-    <section id="mentorship">
-      <h2>Research & Mentorship</h2>
-      <p class="intro">Committed to postgraduate research training, scholarly mentorship and supporting emerging mathematicians.</p>
-      <div class="grid">
-        <article class="card"><h3>Postgraduate supervision</h3><p>Supervision experience includes doctoral and master's students. Add student names, thesis topics, status and graduation years—with permission where appropriate.</p></article>
-        <article class="card"><h3>Academic mentorship</h3><p>Supporting students and colleagues through research guidance, collaboration, academic development and scholarly engagement.</p></article>
-      </div>
-    </section>
-
-    <section id="leadership">
-      <h2>Leadership</h2>
-      <p class="intro">As Dean of the School of Mathematics, Statistics and Actuarial Science at Maseno University, Dr. Okoth contributes to academic leadership, institutional development and the advancement of mathematics education and research.</p>
-      <div class="grid">
-        <article class="card leadership"><h3>School leadership</h3><ul><li>Provide leadership and coordination for the School’s academic and administrative priorities.</li><li>Support quality teaching, student experience and academic programme development.</li><li>Promote a collaborative and collegial environment among staff and students.</li></ul></article>
-        <article class="card leadership"><h3>Research leadership</h3><ul><li>Encourage research activity, scholarly output and postgraduate training.</li><li>Build local and international research partnerships.</li><li>Support grant development and collaborative research initiatives.</li></ul></article>
-        <article class="card leadership"><h3>Institutional engagement</h3><ul><li>Contribute to School and University strategic objectives.</li><li>Engage with University management, colleagues, students, alumni and partners.</li><li>Highlight the School’s achievements and academic contribution.</li></ul></article>
-        <article class="card leadership"><h3>Partnerships & initiatives</h3><p>Research partnership activity includes international collaboration and grant-supported initiatives in the enumeration of tree families and flattened combinatorial structures.</p></article>
-      </div>
-    </section>
-
-    <section id="collaborations">
-      <h2>Collaborations & Research Partnerships</h2>
-      <p class="intro">Research collaboration connects mathematical ideas, institutions and scholars across countries.</p>
-      <div class="card">
-        <ul>
-          <li>Prof. Stephan Wagner — Graz University of Technology, Austria</li>
-        </ul>
-        <p>Names, affiliations and titles should be confirmed before publication.</p>
-      </div>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p class="intro">For academic enquiries, research collaboration, postgraduate supervision and professional engagement:</p>
-      <div class="card"><strong>Dr. Isaac Owino Okoth</strong><br>Dean, School of Mathematics, Statistics and Actuarial Science<br>Maseno University, Kenya<br><p><em>Add your official institutional email and any preferred professional links here.</em></p></div>
-    </section>
-  </main>
-
-  <footer>© <span id="year"></span> Dr. Isaac Owino Okoth · Maseno University, Kenya<br>Academic profile and research website</footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-</body>
-</html>
+<section id="publications" style="background:#edf2f6"><div class="wrap"><div class="section-head"><div class="kicker">Selected academic record</div><h2>Publications & scholarly works</h2><p>All 53 papers and scholarly works listed in the CV are included below, grouped by publication status and searchable by title, author or year.</p></div>
+<div class="pub-tools"><input id="search" type="search" placeholder="Search publications…" aria-label="Search publications"><select id="filter" aria-label="Filter publications"><option value="all">All works</option><option value="published">Published / journal entries</option><option value="accepted">Accepted</option><option value="review">Under review</option><option value="prep">In preparation</option></select></div>
+<div class="pub-count" id="pubCount">Showing 53 works</div><div class="pub-list" id="pubList"></div><button class="more" id="showMore" type="button">Show all publications</button>
+</div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="kicker">Contact</div><h2>Connect with Dr. Okoth</h2><p>For academic enquiries, research collaboration and postgraduate matters.</p></div>
+<div class="grid"><div class="panel"><h3>Maseno University</h3><p>School of Mathematics, Statistics and Actuarial Science<br>Maseno University<br>P.O. Box 333-40105, Maseno, Kenya</p><p><strong>Email</strong><br><a href="mailto:ookoth@maseno.ac.ke">ookoth@maseno.ac.ke</a><br><a href="mailto:owino@aims.ac.za">owino@aims.ac.za</a></p><p><strong>Phone</strong><br><a href="tel:+254725911646">+254 725 911 646</a></p></div>
+<div class="panel"><h3>Research interests</h3><div class="tags"><span class="tag">Enumerative Combinatorics</span><span class="tag">Tree-like Structures</span><span class="tag">Graph Theory</span><span class="tag">Number Theory</span><span class="tag">Mathematics Education</span></div><p style="margin-top:20px;color:var(--muted)">This profile is based on the CV supplied for this website. For corrections or additional links, update the source details before publishing.</p></div></div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><div><h2>Dr. Isaac Owino Okoth</h2><p>Senior Lecturer in Mathematics</p><p>Maseno University, Kenya</p></div><div><p><a href="#home">Back to top ↑</a></p><p><a href="mailto:ookoth@maseno.ac.ke">ookoth@maseno.ac.ke</a></p></div></div><div class="small">© <span id="year"></span> Dr. Isaac Owino Okoth. Academic profile.</div></div></footer>
+<script>
+const publications = [
+["I. O. Okoth, Higher dimensional plane trees with marked edges, Utilitas Mathematica, 2026.","published"],
+["A. O. Nyariaro, I. O. Okoth and F. O. Nyamwala, Marked noncrossing trees, Journal of Combinatorial Mathematics and Combinatorial Computing, 2026.","published"],
+["P. N. Macharia, I. O. Okoth and J. O. Bonyo, Marked 2-plane multitrees, Utilitas Mathematica, 2026.","published"],
+["A. O. Nyariaro, I. O. Okoth and F. O. Nyamwala, Generalization for a formula of marked plane trees, American Journal of Combinatorics, 2026.","published"],
+["F. O. Oduol, I. O. Okoth and C. M. Kaneba, Counting vertices among all higher-dimensional plane trees, J. Discrete Math. Appl., 2026.","published"],
+["I. O. Okoth and D. M. Kasyoki, Generalized plane trees, Bull. Inst. Combin. Appl., 2026.","published"],
+["F. N. Omondi, F. O. Onyango and I. O. Okoth, Alternative Methods for Solving Some Random Walk Problems: First Passage Times, Asian Journal of Probability and Statistics, 2026.","published"],
+["I. O. Okoth, Enumeration of a family of set partitions and tree-like structures, Online J. Anal. Comb., 2025.","published"],
+["Y. W. Kariuki and I. O. Okoth, Enumeration and bijections of a class of labelled plane trees and related structures, J. Nepal Math. Society, 2025.","published"],
+["F. O. Oduol, I. O. Okoth and F. O. Nyamwala, Enumeration of a variant of k-noncrossing trees, Commun. Combin. Crypt. & Comp. Sci., 2025.","published"],
+["Y. W. Kariuki and I. O. Okoth, On a class of skew Dyck paths, J. Discrete Math. Appl., 2025.","published"],
+["S. A. Abayo, I. O. Okoth and D. M. Kasyoki, Counting formulas for weakly labelled plane tree-like structures, J. Discrete Math. Appl., 2025.","published"],
+["A. O. Nyariaro, I. O. Okoth and F. O. Nyamwala, Generalized k-plane trees, J. Discrete Math. Appl., 2025.","published"],
+["F. O. Oduol, I. O. Okoth and F. O. Nyamwala, Generalization of a variant of k-plane trees, Math. Syst. Sci., 2025.","published"],
+["F. O. Oduol, I. O. Okoth and F. O. Nyamwala, On a variant of k-plane trees, J. Alg. Combin. Discret. Struc. & Appl., 2025.","published"],
+["K. O. Lumumba, I. O. Okoth and D. M. Kasyoki, Refined enumeration of 2-plane trees, Europ. J. Math. Appl., 2025.","published"],
+["V. O. Wamnyolo, M. O. Oyengo and I. O. Okoth, Properties of pseudo-orthogonal Chebyshev-like polynomials, Europ. J. Math. Appl., 2025.","published"],
+["I. O. Okoth and S. Wagner, Refined enumeration of k-plane and k-noncrossing trees, Annals Combin., 2024.","published"],
+["Y. W. Kariuki, I. O. Okoth and F. O. Nyamwala, On non-decreasing 2-plane trees, Commun. Combin. Crypt. & Comp. Sci., 2024.","published"],
+["A. O. Nyariaro and I. O. Okoth, Bijections for a class of trees, Trans. Combin., 2024.","published"],
+["A. O. Nyariaro and I. O. Okoth, Enumeration of k-plane trees and forests, Commun. Combin. Crypt. & Comp. Sci., 2024.","published"],
+["Y. W. Kariuki, I. O. Okoth and F. O. Nyamwala, Counting formulas and bijections of nondecreasing 2-noncrossing trees, Electron. J. Math., 2024.","published"],
+["F. O. Oduol and I. O. Okoth, Counting vertices among all noncrossing trees by levels and degrees, Commun. Combin. Crypt. & Comp. Sci., 2024.","published"],
+["C. A. Onyango, I. O. Okoth and D. M. Kasyoki, Enumeration of plane and d-ary tree-like structures, Annals Math. & Comp. Sci., 2023.","published"],
+["Y. W. Kariuki and I. O. Okoth, Bijections of plane Husimi graphs and certain combinatorial structures, Europ. J. Math. Appl., 2023.","published"],
+["S. A. Abayo, I. O. Okoth and D. M. Kasyoki, Reachability in complete t-ary trees, Annals Math. Comp. Sci., 2023.","published"],
+["I. O. Okoth, Bijections of k-plane trees, Open J. Discret. Appl. Math., 2022.","published"],
+["I. O. Okoth, Enumeration of k-noncrossing trees and forests, Commun. Combin. Optim., 2022.","published"],
+["Z. O. Juma, I. O. Okoth and M. O. Oyengo, Delivery of Integral Calculus at Maseno University: Is STACK really playing an integral part?, International Journal of Emerging Technologies and Learning, 2022.","published"],
+["A. O. Nyariaro and I. O. Okoth, Reachability results in plane trees, Commun. Adv. Math. Sci., 2021.","published"],
+["I. O. Okoth, On noncrossing and plane tree-like structures, Commun. Adv. Math. Sci., 2021.","published"],
+["I. O. Okoth, Refined enumeration of 2-noncrossing trees, Notes in Number Theory and Discrete Mathematics, 2021.","published"],
+["I. O. Okoth and A. O. Nyariaro, Reachability results in labelled t-ary trees, Open J. Math. Sci., 2021.","published"],
+["I. O. Okoth, On 2-noncrossing increasing trees, Open J. Discret. Appl. Math., 2021.","published"],
+["F. O. Oduol and I. O. Okoth, On Generalized Fibonacci Sequences, Commun. Adv. Math. Sci., 2020.","published"],
+["I. O. Okoth and S. Wagner, Locally oriented noncrossing trees, Electron. J. Combin., 2015.","published"],
+["I. O. Okoth and D. A. Stern, Block mutation of block quivers, International J. Algebra, 2010.","published"],
+["I. O. Okoth and F. O. Oduol, On Shifted Fibonacci Polynomials, J. Math. Study, 2025.","accepted"],
+["S. A. Abayo, I. O. Okoth and D. M. Kasyoki, Generalization of tree-like structures.","review"],
+["V. O. Wamnyolo, M. O. Oyengo and I. O. Okoth, On generalized Chebyshev-like polynomials.","review"],
+["P. Emong, I. O. Okoth and M. O. Oyengo, Noncrossing trees with distinguished children.","review"],
+["P. Emong and I. O. Okoth, Higher dimensional plane trees with distinguished children.","review"],
+["P. N. Macharia, I. O. Okoth and J. O. Bonyo, Enumeration of marked k-plane trees with multiple edges.","review"],
+["I. O. Okoth and S. Wagner, Trees with a fixed number of crossings.","prep"],
+["I. O. Okoth and S. Wagner, Exact and asymptotic enumeration of rooted trees with vertex colourings.","prep"],
+["I. O. Okoth and S. Wagner, Bijections of trees with exactly one crossing.","prep"],
+["V. O. Wamnyolo, M. O. Oyengo and I. O. Okoth, Residue classes and convolutions of Lucas numbers and Chebyshev polynomials.","prep"],
+["P. N. Macharia, I. O. Okoth and J. O. Bonyo, Bijections of marked 2-plane trees.","prep"],
+["P. N. Macharia, I. O. Okoth and J. O. Bonyo, Marked and multiedge generalized k-plane trees.","prep"],
+["R. O. Onyango, I. O. Okoth and M. O. Oyengo, Enumeration of 2-plane trees with distinguished children.","prep"],
+["I. O. Okoth and O. Nabawanda, Rooted forests vs Locally oriented Cayley trees: A bijection.","prep"],
+["A. O. Nyariaro and I. O. Okoth, Counting k-plane trees by levels.","prep"],
+["A. O. Odwali, I. O. Okoth and D. M. Kasyoki, Forests of tree-like structures.","prep"]
+];
+const labels={published:"Journal / publication entry",accepted:"Accepted for publication",review:"Under review",prep:"In preparation"};
+let expanded=false;
+function render(){
+ const q=document.getElementById('search').value.toLowerCase(), f=document.getElementById('filter').value;
+ const filtered=publications.filter(([t,s])=>(f==='all'||s===f)&&t.toLowerCase().includes(q));
+ const shown=expanded?filtered:filtered.slice(0,12);
+ document.getElementById('pubList').innerHTML=shown.map(([t,s])=>`<div class="publication">${t.replace(/(Higher dimensional plane trees with marked edges|Marked noncrossing trees|Marked 2-plane multitrees|Generalized plane trees|Locally oriented noncrossing trees)/g,'<em>$1</em>')} <span class="status">· ${labels[s]}</span></div>`).join('')||'<p>No matching works found.</p>';
+ document.getElementById('pubCount').textContent=`Showing ${shown.length} of ${filtered.length} matching works`;
+ document.getElementById('showMore').style.display=filtered.length>12?'inline-block':'none';
+ document.getElementById('showMore').textContent=expanded?'Show fewer':'Show all matching works';
+}
+document.getElementById('search').addEventListener('input',()=>{expanded=false;render()});
+document.getElementById('filter').addEventListener('change',()=>{expanded=false;render()});
+document.getElementById('showMore').addEventListener('click',()=>{expanded=!expanded;render()});
+document.getElementById('year').textContent=new Date().getFullYear();render();
+</script>
+</body></html>
