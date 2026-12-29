@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic website of Dr. Isaac Owino Okoth, Dean of the School of Mathematics, Statistics and Actuarial Science at Maseno University.">
+  <title>Dr. Isaac Owino Okoth | Mathematics & Leadership</title>
+  <style>
+    :root { --navy:#102a43; --blue:#176b87; --gold:#d6a84f; --ink:#243b53; --muted:#627d98; --paper:#f5f8fb; --white:#fff; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family: system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:var(--ink); background:var(--paper); line-height:1.65; }
+    a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
+    .topbar { background:var(--navy); color:white; padding:14px 5%; display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .brand { font-weight:750; letter-spacing:.02em; }
+    nav { display:flex; flex-wrap:wrap; gap:16px; justify-content:flex-end; }
+    nav a { color:#eaf2f8; font-size:.92rem; }
+    .hero { background:linear-gradient(125deg,#102a43 0%,#176b87 100%); color:white; padding:76px 5% 70px; }
+    .hero-inner { max-width:1120px; margin:auto; display:grid; grid-template-columns:1.5fr .8fr; gap:40px; align-items:center; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.15em; color:#f2d28a; font-size:.78rem; font-weight:700; }
+    h1 { font-size:clamp(2.2rem,5vw,4rem); line-height:1.1; margin:12px 0 18px; }
+    .hero p { max-width:680px; font-size:1.1rem; color:#e6f0f6; }
+    .portrait { min-height:290px; border:1px solid #ffffff55; border-radius:22px; background:#ffffff12; display:flex; align-items:center; justify-content:center; text-align:center; padding:25px; color:#dceaf3; }
+    .portrait strong { display:block; font-size:1.1rem; }
+    .buttons { display:flex; gap:12px; flex-wrap:wrap; margin-top:26px; }
+    .btn { display:inline-block; padding:11px 18px; border-radius:8px; font-weight:650; }
+    .btn.gold { background:var(--gold); color:#172b3a; } .btn.outline { border:1px solid #dceaf3; color:white; }
+    main { max-width:1120px; margin:auto; padding:22px 5% 65px; }
+    section { padding:38px 0; scroll-margin-top:30px; }
+    h2 { color:var(--navy); font-size:clamp(1.6rem,3vw,2.2rem); margin:0 0 16px; }
+    .intro { max-width:780px; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-top:22px; }
+    .card { background:white; padding:23px; border-radius:14px; border:1px solid #e3ebf2; box-shadow:0 5px 18px #102a4308; }
+    .card h3 { margin:0 0 8px; color:var(--navy); }
+    .leadership { border-left:4px solid var(--gold); }
+    .tag { display:inline-block; background:#eaf3f7; color:#176b87; border-radius:20px; padding:4px 10px; font-size:.82rem; margin:4px 5px 0 0; }
+    ul { padding-left:20px; } li { margin:6px 0; }
+    .callout { background:#eaf2f8; padding:22px; border-radius:12px; margin-top:18px; }
+    footer { background:var(--navy); color:#dceaf3; padding:28px 5%; text-align:center; font-size:.92rem; }
+    footer a { color:#f2d28a; }
+    @media(max-width:760px) { .hero-inner { grid-template-columns:1fr; } .portrait { min-height:160px; } .grid { grid-template-columns:1fr; } .topbar { align-items:flex-start; flex-direction:column; } nav { justify-content:flex-start; gap:10px 14px; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Isaac Owino Okoth</div>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#research">Research</a><a href="#mentorship">Mentorship</a>
+      <a href="#leadership">Leadership</a><a href="#collaborations">Collaborations</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">Mathematics · Research · Academic Leadership</div>
+        <h1>Dr. Isaac Owino Okoth</h1>
+        <p>Dean, School of Mathematics, Statistics and Actuarial Science<br>Maseno University, Kenya</p>
+        <p>Academic, researcher and mentor working in pure mathematics, with research interests in combinatorics and enumerative structures.</p>
+        <div class="buttons">
+          <a class="btn gold" href="#research">Explore Research</a>
+          <a class="btn outline" href="#leadership">Leadership Profile</a>
+        </div>
+      </div>
+      <div class="portrait"><div><strong>Profile photograph</strong>Replace this panel with your preferred professional portrait.</div></div>
+    </div>
+  </div>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p class="intro">Dr. Isaac Owino Okoth is a mathematician at Maseno University, Kenya, serving as Dean of the School of Mathematics, Statistics and Actuarial Science. His academic work combines mathematical research, postgraduate supervision, collaboration and school leadership.</p>
+      <div class="callout"><strong>Academic appointment:</strong> Senior Lecturer in Pure Mathematics (effective 1 July 2025) · Dean, School of Mathematics, Statistics and Actuarial Science.</div>
+    </section>
+
+    <section id="research">
+      <h2>Research & Publications</h2>
+      <p class="intro">Research interests include enumerative combinatorics and the study of tree families and related combinatorial structures.</p>
+      <div class="grid">
+        <article class="card"><h3>Research themes</h3><span class="tag">Enumerative Combinatorics</span><span class="tag">Tree Enumeration</span><span class="tag">Combinatorial Structures</span><span class="tag">Generating Functions</span><p>Research on counting, structural properties and bijective relationships among combinatorial families.</p></article>
+        <article class="card"><h3>Selected publications</h3><p>Add publication titles, journal names, years, DOI links and downloadable manuscripts here. This section is prepared for a verified publication list.</p><p><a href="#contact">Request or share publication details →</a></p></article>
+      </div>
+    </section>
+
+    <section id="mentorship">
+      <h2>Research & Mentorship</h2>
+      <p class="intro">Committed to postgraduate research training, scholarly mentorship and supporting emerging mathematicians.</p>
+      <div class="grid">
+        <article class="card"><h3>Postgraduate supervision</h3><p>Supervision experience includes doctoral and master's students. Add student names, thesis topics, status and graduation years—with permission where appropriate.</p></article>
+        <article class="card"><h3>Academic mentorship</h3><p>Supporting students and colleagues through research guidance, collaboration, academic development and scholarly engagement.</p></article>
+      </div>
+    </section>
+
+    <section id="leadership">
+      <h2>Leadership</h2>
+      <p class="intro">As Dean of the School of Mathematics, Statistics and Actuarial Science at Maseno University, Dr. Okoth contributes to academic leadership, institutional development and the advancement of mathematics education and research.</p>
+      <div class="grid">
+        <article class="card leadership"><h3>School leadership</h3><ul><li>Provide leadership and coordination for the School’s academic and administrative priorities.</li><li>Support quality teaching, student experience and academic programme development.</li><li>Promote a collaborative and collegial environment among staff and students.</li></ul></article>
+        <article class="card leadership"><h3>Research leadership</h3><ul><li>Encourage research activity, scholarly output and postgraduate training.</li><li>Build local and international research partnerships.</li><li>Support grant development and collaborative research initiatives.</li></ul></article>
+        <article class="card leadership"><h3>Institutional engagement</h3><ul><li>Contribute to School and University strategic objectives.</li><li>Engage with University management, colleagues, students, alumni and partners.</li><li>Highlight the School’s achievements and academic contribution.</li></ul></article>
+        <article class="card leadership"><h3>Partnerships & initiatives</h3><p>Research partnership activity includes international collaboration and grant-supported initiatives in the enumeration of tree families and flattened combinatorial structures.</p></article>
+      </div>
+    </section>
+
+    <section id="collaborations">
+      <h2>Collaborations & Research Partnerships</h2>
+      <p class="intro">Research collaboration connects mathematical ideas, institutions and scholars across countries.</p>
+      <div class="card">
+        <ul>
+          <li>Prof. Stephan Wagner — Graz University of Technology, Austria</li>
+          <li>Dr. Michael Wallner — TU Wien, Austria</li>
+          <li>Dr. Olivia Nabawanda — Makerere University, Uganda</li>
+          <li>Prof. Dimbinaina Ravalisouna — Stellenbosch University, South Africa</li>
+        </ul>
+        <p>Names, affiliations and titles should be confirmed before publication.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="intro">For academic enquiries, research collaboration, postgraduate supervision and professional engagement:</p>
+      <div class="card"><strong>Dr. Isaac Owino Okoth</strong><br>Dean, School of Mathematics, Statistics and Actuarial Science<br>Maseno University, Kenya<br><p><em>Add your official institutional email and any preferred professional links here.</em></p></div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Dr. Isaac Owino Okoth · Maseno University, Kenya<br>Academic profile and research website</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
